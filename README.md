@@ -2,7 +2,6 @@
 
 ML.NET ile bir görüntünün **daire**, **kare** veya **üçgen** olduğunu tahmin eden Windows Forms uygulaması.
 
-**Öğrenci:** [Ad Soyad] — [Öğrenci No]
 
 ## Kullanılan teknolojiler
 - C#, .NET 8, Windows Forms
@@ -31,11 +30,16 @@ ML.NET ile bir görüntünün **daire**, **kare** veya **üçgen** olduğunu tah
 - Eğitim ortamı: CPU
 
 ## Ekran görüntüleri
-![Tekli tahmin]c:\Users\Selim\Desktop\YMH219-ImageClassifier\screenshots\Ekran görüntüsü 2026-12-07 221833.png
-![Toplu tahmin]c:\Users\Selim\Desktop\YMH219-ImageClassifier\screenshots\Ekran görüntüsü 2026-12-07 222047.png
+![Tekli tahmin]![alt text](<Ekran görüntüsü 2026-12-07 221833.png>)
+![Toplu tahmin]![alt text](<Ekran görüntüsü 2026-12-07 222047.png>)
 
 ## Bilinen sınırlamalar
 - Model yalnızca sade zeminli sentetik şekillerle eğitildi; gerçek fotoğraflarda başarısı düşük olur.
 - Üç sınıftan biri olmayan görüntüler de bu sınıflardan birine atanır.
 - Yalnızca 64 bit Windows hedeflenir.
 - Proje yolunda Türkçe karakter olması TensorFlow'da sorun çıkarabilir.
+
+## Öğrenci Bilgileri
+- Ad Soyad:SelimYagbasan    
+- Öğrenci Numarası: 250541111
+- Ders: Nesne Tabanlı Programlama (YMH 219)
